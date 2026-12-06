@@ -1,5 +1,5 @@
 {
-  "content_sha256": "0f62f56d3329c96f8025b32694e470da56f9c5cc74054a6c5b4e60f331245b21",
+  "content_sha256": "6234f63fced66952120fd00a00d58d72c4075445035762c4a4fcc03ce4588983",
   "excluded_path_count": 1,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -45,17 +45,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "ea1d9a1a9625e610fe0f89f6b90e285ff54427ecbb0e28fac75fc17884aff82e",
+      "sha256": "b88474aaead45633aea9a9d0b07c13ba97d5a2117fd1159196928a6e9518573b",
       "source_blob": null
     },
     {
-      "bytes": 4501,
+      "bytes": 6569,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "3e093c51fd13cd57faea3b7d85345c07a5f9db90a7e278fe253e24ad33c07a10",
-      "source_blob": "b37fc0784bdfe56c6eadeb118541e884983effe9"
+      "sha256": "2ccba940c5de8772a54829190c857e06e1d4f5afb556d74e5b006dc7585951f5",
+      "source_blob": "b2ea59af395f185844b692e29b0fac42013b8e2b"
     },
     {
       "bytes": 567,
@@ -76,58 +76,58 @@
       "source_blob": "5c023e1d90d461bc45473802bf09861b33120625"
     },
     {
-      "bytes": 1658,
+      "bytes": 3555,
       "mode": "100644",
       "path": "refs.bib",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "1d30931dbef5eb0c142f26cacf33af5ae7af84aca8e4157737764be1392f92a8",
-      "source_blob": "cf404f0f8958042042276af44acce6660e9879ce"
+      "sha256": "896114f3d1c3264be223920cb3fc49294b3b45e90ba12cb36f6e094499ebeacf",
+      "source_blob": "bebf684630e5ab3b4466d46e82620c33b00f8460"
     },
     {
-      "bytes": 131422,
+      "bytes": 165357,
       "mode": "100644",
       "path": "sym5_fano_family.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "c96b02018773896e88c8e27528e85e2b24869209671dbaa736c3aea920990576",
-      "source_blob": "2c2897cc9fbedc3efcf106d3ddfd9f682cc34bb1"
+      "sha256": "e504cd30b928cc3e8387d844f31360ec6777c4560c73aeda004f6fd9dc97d30e",
+      "source_blob": "4ae306f2199b5d065a6f87821b9348850044951c"
     },
     {
-      "bytes": 34594,
+      "bytes": 51654,
       "mode": "100644",
       "path": "sym5_fano_family.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "c4d0e225b5cafa04486dbef89c0be6b547a2fd38322df5c0ec01f4bd1045cee7",
-      "source_blob": "63b403b1903aa92407015e6558f81adeb795bd7b"
+      "sha256": "0d5ac902ad8e45cfafab6a7a12a24d9ddcfa34248c9e6d302a4321069309b794",
+      "source_blob": "dcb7bd618706103631747d7fd418239a2268fee9"
     },
     {
-      "bytes": 2189,
+      "bytes": 3986,
       "mode": "100644",
       "path": "verification/README.md",
       "rewrites": [],
       "role": "verification",
-      "sha256": "f0165da16da7b8c47afd56fa6bf71824661b1aa425d513f59afb07aa26f9d32a",
-      "source_blob": "9c167ba531780bc1c498614538149ae6cc90c514"
+      "sha256": "e9275a4e7643f58ad952ef283152a5a8e9dcb2d1c59889c54e90c870990533f4",
+      "source_blob": "843b2b5bcf7b017b85c6e5fba253abe5a1eb0a65"
     },
     {
-      "bytes": 6571,
+      "bytes": 12486,
       "mode": "100644",
       "path": "verification/SHA256SUMS",
       "rewrites": [],
       "role": "verification",
-      "sha256": "5203407b0631f6c56ed8e4972254f53e2f1bfb0cc13d5ecba54f4c821a9738ca",
-      "source_blob": "489b3d3f5267e64cb3cae73fad4276592eed5a67"
+      "sha256": "fcebd020521ec1c1cc2df4d14d1fc4567ddb2e05a27068ade27acdf85fed18d0",
+      "source_blob": "04fc4081da243417224bf3ccdb750773572e5ee4"
     },
     {
-      "bytes": 2445,
+      "bytes": 4817,
       "mode": "100644",
       "path": "verification/byte-counts.tsv",
       "rewrites": [],
       "role": "verification",
-      "sha256": "3e70fc71cb1cff18f6ab43fb9c2237c586e03e121da9699b4710b173de7dac0a",
-      "source_blob": "4e4445340ff7340fd62407efd3d5c652f62aeb59"
+      "sha256": "c801bfb1068f52417829f5ccc82abc607eaed4f7c46a38346890ea3c0d27dab7",
+      "source_blob": "cbad279a59ed0fd44b4321768ea60b86e9d8ee36"
     },
     {
       "bytes": 1868,
@@ -571,6 +571,483 @@
       "source_blob": "1b0fa45033562a20f15961664d93263beb7285d7"
     },
     {
+      "bytes": 3655,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/SHA256SUMS",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "35f31e6f59ac38615bf5b5376d23f4e75652adeac863aba11b5ad1f68a2a9c24",
+      "source_blob": "a3387502ef732e629eeef55f7a6b76ff626553ec"
+    },
+    {
+      "bytes": 4786,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/assemble.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "ab9510dbfe49c668d19785540a97d550a64b970f3b02c0e0ee8173eb47993889",
+      "source_blob": "3a7babaa81f2791769e19f80757dbb1b1077f727"
+    },
+    {
+      "bytes": 3252,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/check-lines.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "2b3385750e55c5663e53720b7e8f7b6302bb2f28e231d2dec1452fa0ab59ff12",
+      "source_blob": "7e74a2be5b2aa6991811a31f77059ed67597d76c"
+    },
+    {
+      "bytes": 1136,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/fibre.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "9e82367c5e7f00132af17880e89dd8f4f055c4f420363979e6fef8cdc5c4b816",
+      "source_blob": "99b94119fc49533f76928f531ce2f02368527949"
+    },
+    {
+      "bytes": 20485,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/geometry/certificate.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "407e8b727424520bf78e1edb3f27cc784f3436a26e64f1ad962ee1214091c673",
+      "source_blob": "fbb41eb8dcaa180018c021388ddaf6fa41b20a9f"
+    },
+    {
+      "bytes": 2834,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/geometry/charts.gp",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "7c52bb9765d8c6de2038222f5adb4440dc4a3485dffdd06f20974b0881b17b45",
+      "source_blob": "b3dd6fdb56108df8a60ef394fd1a3dafa6e6d755"
+    },
+    {
+      "bytes": 6007,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/geometry/check.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "d647c644760377158d52cc83b23667647bd47f9df8b704a269d9ca7ee93948f8",
+      "source_blob": "6338d579d4546525bc37541223df603576620372"
+    },
+    {
+      "bytes": 3337,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/lines-149.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "f3fd138619df52ea0c1221d51f37d0d367e751eff1d6570eb6a6550886543cd8",
+      "source_blob": "1d8e4b51bbf169436011ecb7047012a5ea839b0d"
+    },
+    {
+      "bytes": 3353,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/lines-401.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "92268d823b2ff7a69ab8b4d5ad0c03514825578abca03cf02b77f44a6547305c",
+      "source_blob": "b80283e834876c32c970d659f124d005a3ca4e74"
+    },
+    {
+      "bytes": 3355,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/lines-419.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "c18454ac25bf8d420b6dd4ae4a483d8aee201c8b2b01b2a6a84dc26f518af401",
+      "source_blob": "401dec8a6532cb14da3f0652e31d362476410da1"
+    },
+    {
+      "bytes": 1077,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/measure/149-w--11.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "09e2dbd426498c83dee8955c69cdc0e80b32d23fd9e7711f21469f58b161bf55",
+      "source_blob": "5440ba76a2d644277220c139ab11938af69435b5"
+    },
+    {
+      "bytes": 1076,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/measure/149-w-11.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "1f4b1bc8423ebbf93f504dc54461a59c26614b5c20d0d4e4ee0945e2938db769",
+      "source_blob": "686d8833365db025a0df370028795a80d00fedf1"
+    },
+    {
+      "bytes": 1065,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/measure/149-z--16.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "4ba79c969c51ebe492f167f8c696f5c91b742305ca4d3a2f928bf8d2abcc9d82",
+      "source_blob": "6b625545edb5be03690e6afcf2d5832d60d25c30"
+    },
+    {
+      "bytes": 1064,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/measure/149-z-16.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "b958554f0f3b3212d9d2d4af310452e5416dad845992e352d10832cea89dc793",
+      "source_blob": "1e1650cb928ce28b55e87d906131c86f83c01fc2"
+    },
+    {
+      "bytes": 1087,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/measure/401-z--2.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "54e4d9a7ce1fe09e04a300cfa5b1f44492d50d89805c6946593c15db0f9f1977",
+      "source_blob": "134cd4c681d1bab4886d7b636a46d3fc1367be22"
+    },
+    {
+      "bytes": 1086,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/measure/401-z-2.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "ae81bc0707a7c1e6bc3d5a0d862936a851b2821d1fd0322c1938fbb04c3611ef",
+      "source_blob": "f072dc7ba57e341e29f10d6589573c00d903222f"
+    },
+    {
+      "bytes": 1091,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/measure/419-z--50.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "0b74519bfa1b19e6ff9bcf9b22957983b3dc97f80d36d7970c6df8607f4e3ee7",
+      "source_blob": "ec2e8c79bfbfefa8b0b5052758b6027cec4d311d"
+    },
+    {
+      "bytes": 1090,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/measure/419-z-50.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "c56a0999834f5c6992ded0e681b18b8ca2236199ed73d50fc92c886e51d2f491",
+      "source_blob": "6fda5855311576d95486aab2bb3bffc03379e931"
+    },
+    {
+      "bytes": 4601,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/measure/marked_sums.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "e2f8ed258be08d4dd53898b277b2a2d41e5a9eac370670419044ec13d3dca7ca",
+      "source_blob": "757ced719d5c44a3253c24d46c491d63c7b62aa8"
+    },
+    {
+      "bytes": 552,
+      "mode": "100755",
+      "path": "verification/fibre-9-5/graphs/measure/run-marking.sh",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "474f0e49e5dea92485fc5acbd72a58c5fbcd51795f8f0c0b32262236892e20df",
+      "source_blob": "a8d03b254d619d4aee47ea2b7cd42ba0850e4e76"
+    },
+    {
+      "bytes": 470,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/previous-paper/LICENSE",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "55bd30dbbfb4a62d77bfd74a183e68ac3fa392c12802e0b56ad02613b9248d7c",
+      "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
+    },
+    {
+      "bytes": 859,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/previous-paper/README.md",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "a2c2980320885b9e41a583792e2020e982b9a0fff79f82f5a2108fbbe51808c8",
+      "source_blob": "f3122d8b3205f1b56f34e8902895854cfbafe73b"
+    },
+    {
+      "bytes": 6985,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/previous-paper/conjugate_pair.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "9a119b7433f1579b1c9229abab78f1148106b65aa8a16e0c30657d1c7ce9c179",
+      "source_blob": "1ddeea5e777810ed8e146e5cfe00ee1f9a85afd2"
+    },
+    {
+      "bytes": 7434,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/previous-paper/elliptic-factor.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "1385e3f281b1916f24c93cac17878481a409f9986dfbced39c2fa5e8a9badac5",
+      "source_blob": "4d7d073e71166c7c7b46387f5f5a76c25e5aa4b4"
+    },
+    {
+      "bytes": 9197,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/previous-paper/fano-shadow.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "4cea412b6b9ada262a633696d5737ccbd9a9a956e566f97fc6d92018de33c298",
+      "source_blob": "6b51259504b99ed424c42ca2a38193565f76227d"
+    },
+    {
+      "bytes": 8255,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/previous-paper/fixed_lines.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "b85f05096c5e40bf90a3883d99e14e2006d59179d74a0cbb22395edfece77913",
+      "source_blob": "d46dbd0d0506308d6350f9d0919f37dde23a761a"
+    },
+    {
+      "bytes": 4655,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/previous-paper/k1_fixed_class.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "2093018797b020dc10050b89fdcee64d7c049b654dfd1d7b7ca401c9f10a170a",
+      "source_blob": "6690881a1d731f12223ac30239daf62ff19f7161"
+    },
+    {
+      "bytes": 10221,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/previous-paper/k1_independence_row.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "fe98bbf6f511d2d10fcae2a288e1195154eacb0b934ccbbbbaa1d3d08e332cb7",
+      "source_blob": "320c5ba05b3ac98fb3b4110d2a2535db3f1af4bf"
+    },
+    {
+      "bytes": 7924,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/previous-paper/k1_lines.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "1bf3b84d797d0694cc90cc5f8e0cefb44114d28309519b46e713dc411480d3c0",
+      "source_blob": "86f51dadb599de51d61fbe5fbb02f81eaffe5513"
+    },
+    {
+      "bytes": 1015,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/previous-paper/marked-sums-k2/23-z-9.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "361ea5ff8385f463ccd6105baf6d390ed6bb28ef2f06c7eb99ef8642b168e420",
+      "source_blob": "8e2c826373785c436f9d5b658141ecdd1b111670"
+    },
+    {
+      "bytes": 5893,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/previous-paper/source_orbits.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "b7dfc2624e9036d83e998d8e9a3ec3448b4fe00f3855284c736ca19ec948cfd0",
+      "source_blob": "163a399085e25ab799e860348b874e6149d39e37"
+    },
+    {
+      "bytes": 12171,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/previous-paper/twist_fixed_lines.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "b9003303a965e1a5ddd66bf45746dfb508eb4298fa0493723357f6c7b05d4d46",
+      "source_blob": "b7da6bb068b9b3c19a2f8f6328b928cd65bbe6fa"
+    },
+    {
+      "bytes": 1548,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/replay.sh",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "e072cc16ac106a8979453baa65b92901533faf4e0e06200ae3737b42cedcb5f1",
+      "source_blob": "f6b5dfe7867f97912315579c2d7de2b9c09a298b"
+    },
+    {
+      "bytes": 4864,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/rows.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "22f105b495fdd024a2f11bed915ac1f5d205a20bb060a54daa5dce68d714223b",
+      "source_blob": "0b982c947c0e650ef250242fe11d42c0b81c8ccb"
+    },
+    {
+      "bytes": 4283,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/support/adapter.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "0339a345b5801af71b8b3507a5f0bfbf0784d996dd0053096b3d21409777ba82",
+      "source_blob": "1357a9f22d5f75d4f5b4b58b667efd856045b386"
+    },
+    {
+      "bytes": 1472,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/support/elliptic_trace.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "1a11b554a39c6b2b45c41f1c17d78c9479a34dbceca697c33d2c1e302a6c2a32",
+      "source_blob": "2d8ff2055399326aec2c592baf5504840ed600a5"
+    },
+    {
+      "bytes": 6578,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/support/enumlines.c",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "9abc2cdcee15bdaca2914684dda11aa9a0481997c91fa7004a13219cb96da8ca",
+      "source_blob": "73edfea0ee81404aa235ee0e0c293594827fd780"
+    },
+    {
+      "bytes": 4324,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/support/pair_trace.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "48e7de47ee0fb9cad875ee16c4da2a94f9fdc7b0f64e2dbf2a37d96162374eb1",
+      "source_blob": "ed8ae69b71a367b40164f6cc0e46e218d2f1b0e2"
+    },
+    {
+      "bytes": 4384,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/transport/control.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "3c9d8f682072cc8beb69058f5c394fdb498799fe449dfce2d5bebeb2a4ea0be1",
+      "source_blob": "367c8dff49dc784054f618e7abc83efb493085fa"
+    },
+    {
+      "bytes": 2384,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/transport/control.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "eae4bf3dcbdcdb1bfba3ac8a8d571078dcd51287bb5db0c2530994b31d062a52",
+      "source_blob": "a10e5a291cb1c34f1cb1c03c9f1122d88ec118de"
+    },
+    {
+      "bytes": 178,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/transport/detectors.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "f24a7003f94b83702211d6e1519b3aa9027a6dc5a3f2354001ccf18bf6645815",
+      "source_blob": "6105f51d38fbfb2d898a8d625dff14452d773dbd"
+    },
+    {
+      "bytes": 6059,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/graphs/transport/verify.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "41d0b01a9096fcab7833079d0e7ca0f749018a06e340b6add1046cb0a81669a7",
+      "source_blob": "a54013c88ed0407717f0e8c8e9bd0a11b7ddd2cf"
+    },
+    {
+      "bytes": 871,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/invariants.gp",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "e4a1b02279f703e8ae67c6ce4279540f43dc88d992944a82dd395f419e099395",
+      "source_blob": "286cc1ce6e7cd575b6ec1fbbf67cb53ea6f270f9"
+    },
+    {
+      "bytes": 303,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/invariants.txt",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "6cb8320dc63f3be313ac5aa27e96e88f558ebdc2f704c9f22fe0d9ca7645edf7",
+      "source_blob": "073425234f4e6b2283692a2cafb97bb0d608ebce"
+    },
+    {
+      "bytes": 611,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/lvalue/SHA256SUMS",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "4a663260456cdd0e7be01d5f6929b879fef902126d270904a01bb29c59a0b4a2",
+      "source_blob": "ef1b4917de30788f67f134c196dd8a6dad619066"
+    },
+    {
+      "bytes": 1013,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/lvalue/check.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "8ffb1dcb094ad96d6ff6c8beac83f3836edcf7f55eab6f19de5c1dc00e49d589",
+      "source_blob": "6c06d649c20c1ca1d586ddd109feead1c4ad2007"
+    },
+    {
+      "bytes": 1547,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/lvalue/local.gp",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "ed0da1f069890e9a742904f7d72a241731809437f54f54c89fd4417b8bf4b06c",
+      "source_blob": "e4ee35764e14e1d1675f9d254c56038877cf93f4"
+    },
+    {
+      "bytes": 3056,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/lvalue/replay.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "216a8e11bba2a9ee828b7abea7304d25d33b688c4a34ac69521d938133784a82",
+      "source_blob": "cbd1b9509c8f12fb92983e950c31cd79c7caa501"
+    },
+    {
+      "bytes": 1544,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/lvalue/sym5.cert",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "747d487e4ecf8feb66e722f086473e514efddfd0d441fa84595f7463f821489c",
+      "source_blob": "931b1d3f75bae285e63f5089ea65a82206e5cbb3"
+    },
+    {
+      "bytes": 164,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/lvalue/sym5.local",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "0ad6735fba215a32e63ce8802d7c4fe556513575dd9d0cac9d050602e6dd29c5",
+      "source_blob": "666b14cb9e36ed2bff96fe04b46215ab9f0766da"
+    },
+    {
+      "bytes": 730,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/lvalue/sympow.sh",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "6bf09551e745e01df9994d18da29437ff5bb8bfe1468e5945aad3ffabaa0b51d",
+      "source_blob": "aab57d09d7454eb53fd25d271b6b28f01a69c172"
+    },
+    {
+      "bytes": 205,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/lvalue/sympow.txt",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "87bdf4db40ad482385c945dfe6d71dbdafb68e2178b46d26c6e4df0afd745c35",
+      "source_blob": "b84948bab5303386bcdb05be87dc30a990770cb4"
+    },
+    {
+      "bytes": 1795,
+      "mode": "100644",
+      "path": "verification/fibre-9-5/lvalue/value.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "7ff66488b54599689194967a7d9ca868448a545897abfd5f59b87d59db26be6f",
+      "source_blob": "6112a08840426747112931469a4cb453bd52bcc7"
+    },
+    {
       "bytes": 4493,
       "mode": "100644",
       "path": "verification/fricke-hauptmodul.py",
@@ -688,13 +1165,58 @@
       "source_blob": "d77a8cd6e9f76cd10a26204d14248d068653cde4"
     },
     {
-      "bytes": 622,
+      "bytes": 1504,
       "mode": "100644",
       "path": "verification/replay.sh",
       "rewrites": [],
       "role": "verification",
-      "sha256": "7fc8d99bdae9213fcf5484a7bb5ddfd45ba47a663277f20b94a4cd096e0472f5",
-      "source_blob": "079b2a62df17824665a5d96fb34bc205b04fbe0f"
+      "sha256": "f2f4ef993908960ad2f17f883b412e2dba58951cd965932960e070456fe1f705",
+      "source_blob": "0a72472b5176f974771e9e474aac14e88b252fc8"
+    },
+    {
+      "bytes": 1878,
+      "mode": "100644",
+      "path": "verification/root-numbers/census.gp",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "be69059b4c18c7a71631788c0bf9827cbeca74ca61b9cc88fc6971d812594946",
+      "source_blob": "f6e2cab5f7afbf6e5becdc3b237e02a1c8ad7947"
+    },
+    {
+      "bytes": 535,
+      "mode": "100644",
+      "path": "verification/root-numbers/models.gp",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "f48ae3652bbfee2a2af6394f490c6ca2f080c701e81e19a9ca40c1c711bfd9c4",
+      "source_blob": "c77d51745da8bd1edaaf0f92e503719496ad2bfa"
+    },
+    {
+      "bytes": 7570,
+      "mode": "100644",
+      "path": "verification/root-numbers/run.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "0dc77e92003b327a843e93113efd5a2c327fcd347925b12c1a8763d416928141",
+      "source_blob": "685affdb61c946ff2c241951ef5268e974306641"
+    },
+    {
+      "bytes": 144620,
+      "mode": "100644",
+      "path": "verification/root-numbers/summary.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "25da8b8146bb5728bcb41cca12c53db5077bed90828f23cc2052a04892d3a5f2",
+      "source_blob": "9069ae3a2e8bc42448fa13b77782d3173f827d8f"
+    },
+    {
+      "bytes": 1934,
+      "mode": "100644",
+      "path": "verification/root-numbers/symbolic.gp",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "67272b7c656522614803b3c9c3483c0d1093726b803a91ca72de0d1350d49a49",
+      "source_blob": "910b03dc062869a59e6028dc977b38b297e2580d"
     },
     {
       "bytes": 415,
