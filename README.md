@@ -6,7 +6,7 @@ Tavis Rudd · December 2026
 
 [Manuscript (PDF)](https://tavisrudd.github.io/sym5-fano-family/sym5_fano_family.pdf) · [TeX source](sym5_fano_family.tex) · [Verification and replay](verification/README.md)
 
-**For each fixed prime $`\ell\ge7`$, two Fano surface cycles give independent Bloch–Kato Selmer classes over $`\mathbb Q`$ for the symmetric fifth power of $`E_u`$ at all but finitely many rational parameters $`u`$.** The family comes from the pencil of $`A_5`$-invariant cubic threefolds over a double cover of $`X_0(3)`$. After a common normalization the classes span a saturated lattice. An enlargement of index $`s`$ becomes integral over a number field of degree $`s^6`$, and every field realizing that enlargement has degree divisible by $`s^6`$. The exceptional set is ineffective and may depend on the prime.
+**For each fixed prime $`\ell\ge7`$, two Fano surface cycles give independent Bloch–Kato Selmer classes over $`\mathbb Q`$ for the symmetric fifth power of $`E_u`$ at all but finitely many rational parameters $`u`$.** The family comes from the pencil of $`A_5`$-invariant cubic threefolds over a double cover of $`X_0(3)`$. After a common normalization the classes span a saturated lattice. An enlargement of index $`s`$ becomes integral over a number field of degree $`s^6`$, and every field realizing that enlargement has degree divisible by $`s^6`$. The exceptional set is ineffective and may depend on the prime. On $`X_0(3)`$ itself we prove that a positive lower proportion of rational parameters by height have symmetric fifth root number +1 and central vanishing order at least two.
 
 **Journal plans.** For journal submission, I intend to consolidate the preprints on the Fano cycles over the function field and their specializations. See also [generation over the function field](https://github.com/tavisrudd/sym5-fano-rigidity).
 
@@ -36,6 +36,8 @@ The map $`u\mapsto 27/u`$ sends $`z`$ to $`729/z`$. A three-isogeny $`\psi_u\col
 
 Over $`X_0(3)`$ itself, with $`\delta(z)=(5z-729)/(z-5)`$, the direct cycle $`A_z`$ lives on $`E_z^5`$ and the reciprocal cycle $`B_z`$ on the fifth power of the quadratic twist of $`E_z`$ by $`\delta(z)`$. For all but $`O(H^{3/2}\log H)`$ rational $`z`$ of height at most $`H`$, both Abel–Jacobi classes are nonzero in their Selmer groups, so the Selmer rank of $`\mathrm{Sym}^5E_z`$ over $`\mathbb Q(\sqrt{\delta(z)})`$ is at least two. Rank two over $`\mathbb Q`$ is proved only on the parameter line, where $`\delta`$ is a square. A three-isogeny identifies $`B_z`$ with $`A_{729/z}`$. At seven the curves $`E_z`$ can have good, additive potentially good, or potentially multiplicative reduction; a general local lemma, proved separately in the potentially good and potentially multiplicative cases, ($`H^1_g=H^1_f`$ for $`\mathrm{Sym}^5V_7(E)(-2)`$ over $`\mathbb Q_7`$) puts the classes in the Selmer group.
 
+For $`\gg H^2`$ rational $`z`$ of height at most $`H`$ the symmetric fifth power has sign +1, a zero of order at least two at 3 and a nonzero rational Selmer class at 29. We count pairs $`z,729/z`$ with $`\delta(z)<0`$ and both signs positive. [Quadratic transfer at 29](https://doi.org/10.5281/zenodo.24802771) forces the product of the two central values to vanish. Either member can supply the zero. The count gives no such conclusion on the rational $`u`$-line.
+
 ## A fibre outside the progression
 
 At $`u=3/2`$ the curve has equation $`y^2=x^3-3024x-26136`$. The graph rows at 167 and 223 are $`(4,3)`$ and $`(0,5)`$; their determinant is 6 modulo seven. The two named cycles are therefore independent on this fibre as well. [Graph computations](verification/family-graphs/README.md)
@@ -47,6 +49,8 @@ The product of the local root numbers of $`L(\mathrm{Sym}^5E_u,s)`$ at primes $`
 At the sign $`-1`$ fibre $`u=9/5`$ (curve $`y^2=x^3-72x-36`$, conductor 6480) the two classes are independent in the Selmer group (computer-assisted proof). The conductor, sign and bad Euler factors of the symmetric fifth power are PARI/GP inputs. Numerically, an interval evaluation with explicit rounding and tail bounds gives $`|L'(3)|<1.94\cdot10^{-12}`$ and Watkins' sympow gives $`L'''(3)/3!\approx176.10`$ without error control, as expected of a triple zero. [Root-number census and the fibre at 9/5](verification/README.md)
 
 ## Reproducing the results
+
+The [Lean companion](lean/README.md) covers parts of the argument about cocycles and division degrees. The analytic result on the full modular curve is outside its scope.
 
 From this directory, with GNU Make and Nix available, run:
 

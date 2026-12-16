@@ -1,5 +1,5 @@
 {
-  "content_sha256": "057a0d0efe5015dbde4fed8846c3c117117a700537739f841aa379fed869f206",
+  "content_sha256": "828aa60cb6ae70eec1f05f5ef70cab181514a072863ab21f0e486f4dd1872bf2",
   "excluded_path_count": 2,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -22,13 +22,13 @@
       "source_blob": null
     },
     {
-      "bytes": 581,
+      "bytes": 752,
       "mode": "100644",
       "path": ".zenodo.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "636a3ed1358fb336017a249b2e97164dc90048416b54099f097932d050db52e8",
-      "source_blob": "fc35351e868e588d8efc66854ab283d379c3b81f"
+      "sha256": "994a2fcfbcdca8faa1b6b83448bd873197244d52ba9e4459ff9ac2ed13837c2e",
+      "source_blob": "852df173f3fc13b24cb7bd6f5e768f8f131f2cf8"
     },
     {
       "bytes": 470,
@@ -53,17 +53,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "e6daeff4b5499117461a88ac1d5c2c42379e85563f7a99ebdd904ff9d23eec15",
+      "sha256": "2ef3fbd359a09c3b61c54eaede7284ea50775bd9aaf75b937d4ec40b900e7eb8",
       "source_blob": null
     },
     {
-      "bytes": 9326,
+      "bytes": 10139,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "e49469d60a2a99eb97e6708fd2716cbbd55ab79e19d8a6d6dae56c0c3be669e9",
-      "source_blob": "680ab03569dca9ba085c54babcb468cc9fe68bcb"
+      "sha256": "a879a03e21f55af68e8a429245337548dcb313c2d6ce1cf5364c8dfd507f00de",
+      "source_blob": "4214fd9ed1be5684bb9c12313910947126fb0cc7"
     },
     {
       "bytes": 567,
@@ -84,31 +84,580 @@
       "source_blob": "5c023e1d90d461bc45473802bf09861b33120625"
     },
     {
-      "bytes": 6509,
+      "bytes": 8,
+      "mode": "100644",
+      "path": "lean/.gitignore",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "5375c2c5e323f40c0031aa8c82f66bb9197214001039e6a8c9ff2a5eb3aa24a9",
+      "source_blob": "4080d07dfc31f2b8ff0a971431e329a34ae3674c"
+    },
+    {
+      "bytes": 470,
+      "mode": "100644",
+      "path": "lean/Makefile",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "297e67a5c7614f60eead7f0e2b488f24c5ce22f76f1329d5c97dada70abb923c",
+      "source_blob": "b2f9c230921baa8fc8663adeff0f0a3c2620ddfc"
+    },
+    {
+      "bytes": 19839,
+      "mode": "100644",
+      "path": "lean/README.md",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "709cb83e3f8c7a5115415a76548a24dc3659f3a89bc93c51aeef6c76cd841988",
+      "source_blob": "d06e73df724f0fe98fc63f240a9279586f588e2c"
+    },
+    {
+      "bytes": 3937,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Arithmetic/ElementaryDivisors.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "2e21fe4df3d0468a5d8196f64f8463452eee68c05bc407215fb25b1517d2e212",
+      "source_blob": "6b98310d2f6ab1eda80b57a34328be98927a41c6"
+    },
+    {
+      "bytes": 1716,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Arithmetic/FifthAction.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "3b53d14bb98b16f6fc5e9752d2417c418a5d48087a8b517a1f6f97ba15a2c7f4",
+      "source_blob": "6a27d2aaefc56fda7a01b44306e19298dbeef704"
+    },
+    {
+      "bytes": 2991,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Arithmetic/IntegralImage.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "d3d75b237ae769c7e9a7e3dc4b01edd12b40597eb2776703ab704a9d8eb8e363",
+      "source_blob": "834ba4321cc743a07678b3cdac876fb21050fea3"
+    },
+    {
+      "bytes": 2957,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Arithmetic/MinusPower.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "39167004dca721275560a19e02aab870f757fbf9c4b0b871de02012e8940df26",
+      "source_blob": "fb9183199f4fd36a820afac2754592b197107ff0"
+    },
+    {
+      "bytes": 1741,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Arithmetic/Multiplier.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "e4710090a6dcd18058ce78f83a1342f2820c1b454a57dc0846f055c8fd5dd84a",
+      "source_blob": "2c7c1c0c90c6d773efec00488464929529af4f04"
+    },
+    {
+      "bytes": 1855,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Arithmetic/PowerQuotient.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "2d1ec056944a9c3d2e6c3d8c0f565dade1dacbd15ee0b706d39bd02a3a7fa81f",
+      "source_blob": "ba9791c8a65ddc06f50163819aeabbdb72c02fe9"
+    },
+    {
+      "bytes": 2919,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Arithmetic/Quintic.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "86a43dff6b81874e844fe016f12e45bf8b27a4d9e17eb055343998bede98b2f3",
+      "source_blob": "07e1ccd3d9594b0b5851d9e873e01ebd85ada479"
+    },
+    {
+      "bytes": 2401,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Arithmetic/QuinticAction.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "83f906ae56312a0d832cf33606959ecc187075f18ae63cb5abbe96ea585ee399",
+      "source_blob": "d5752dc89b6a266a5786b7d76efe217c3a06f17d"
+    },
+    {
+      "bytes": 2771,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Arithmetic/TateImage.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "b72463a5cdb89877ef38c789494ec2cb38714f27947e7b60cc03d454b7c6189b",
+      "source_blob": "9c59444a4803abc12906c5f99fad0b6b648994e8"
+    },
+    {
+      "bytes": 2788,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Cohomology/BasisTransport.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "4ebbf074ea57768b899dff6addfb4a86d231dcf7c8492a28c733b99c475a7431",
+      "source_blob": "126416768de449d80ae248f05a33ef27fbe40716"
+    },
+    {
+      "bytes": 4019,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Cohomology/Combination.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "360962eb665a5858779b8178d7bba0916dd0a4ef4d11b463a78e1732aac047b8",
+      "source_blob": "09aeddb7affc5746eea72b2f37c158295ba558a6"
+    },
+    {
+      "bytes": 3450,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Cohomology/ContinuousDivision.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "c4699c4312a6f8b96e9d9229afb14f4ada18396ca7a45f54718e3f9b7f999d40",
+      "source_blob": "49713ab351acadedc116315c21df8a00e86dd295"
+    },
+    {
+      "bytes": 4658,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Cohomology/Denominators.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "f8c7d1f1b2cb1d8b26607942ebc356df8001ccd74d8acc086331e6a904988acb",
+      "source_blob": "c51f692c32cfc3db3d2a9383a3ac5106aec8783f"
+    },
+    {
+      "bytes": 3393,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Cohomology/FieldRestriction.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "825d187b3c8b897b4e32716e4694b5250f7353c3200b2c650288e82c31c18fdd",
+      "source_blob": "6cc55c310f9bac05f561a8ec7537782f95913293"
+    },
+    {
+      "bytes": 3161,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Cohomology/GlobalClasses.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "81774d88f75f60d783f84c1b2cf66974eedc678be9a6dd7b37ffc8e7350a6834",
+      "source_blob": "9d50b23a7f1e634e7ef287e94c14dae362cc1a34"
+    },
+    {
+      "bytes": 3905,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Cohomology/KernelTest.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "ef2f3e1699daa2e8af81ad693f73d5a7ad46026f7fc3d3ba384aa1ae014ec911",
+      "source_blob": "2fcb06055cf4feb3b4ec2b2256ddf4a80b72d914"
+    },
+    {
+      "bytes": 2497,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Cohomology/PlaneClasses.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "583d2aae8f8bc91af4d5aebcae31bd125906d29ca5b876712feecc60956ef00e",
+      "source_blob": "152f22fa13348e1cd4b0903d4c1136156f28a529"
+    },
+    {
+      "bytes": 2865,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Cohomology/Restriction.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "d5400d0d8c22b2ffa3dafaf956eafafd7d100c66e61cfc178a121d05fb40988d",
+      "source_blob": "667004607a88c200a562eef04ec2adb8a167094c"
+    },
+    {
+      "bytes": 2702,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Cohomology/Witness.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "8a95b793ab880af4a74357750a1cb2f095e58ab772373ef2fcd6dae2c8b1c588",
+      "source_blob": "f2112bc4d9d1ef40661fca46a3498a6a257b5b09"
+    },
+    {
+      "bytes": 2108,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/GroupTheory/IndexExample.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "e6851fedb451d325190dc89da23273d7efe3d1a1159329016e61eea0524e0d49",
+      "source_blob": "9be7e21d10efd766e27cff65d9e4bc7898caa042"
+    },
+    {
+      "bytes": 2073,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/GroupTheory/RelativeIndex.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "34d371ca23649797bb3017e1ffa6c79850575d68ba0504a9dec2b48dc5ed330c",
+      "source_blob": "faf71ffe5b38d19a0ee3edd4fbbec8df3cf3a1fe"
+    },
+    {
+      "bytes": 4262,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/GroupTheory/Stabilizer.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "4985bc4fd7813f4c58a054257bdc273301cf16548d1415f0e460823f102a912a",
+      "source_blob": "b2285bb62cd06bbc8ce38deb3686e688138dfdf2"
+    },
+    {
+      "bytes": 2866,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/LinearAlgebra/ChainAction.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "df2a6d1517ac7832f2b0e2844d15e40b99abe61b317522e8a2723bcd8c1370f3",
+      "source_blob": "aab905f56b5a616232aa10d0071610b2b531d81b"
+    },
+    {
+      "bytes": 3661,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/LinearAlgebra/FullChain.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "f6a457fcf2f27abc7de86e718a41f91ef87b219f911b4d5d49c4c81932690a85",
+      "source_blob": "dbde0d9495f7efebe8fb88af06afe6e47a7665b5"
+    },
+    {
+      "bytes": 4488,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/LinearAlgebra/Plane.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "a8fc0df89ec3919d4ba9cbdb849f653e2694c5ac7af47afa8e463a16e82f4869",
+      "source_blob": "644121ed7bcaaa208ba789f9f38f8ebcc2540a9e"
+    },
+    {
+      "bytes": 2654,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/LinearAlgebra/ProductDifference.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "68d6fd965b34fdc2adea4858d9cf4a6583b86cc997b765e3f304def10d906434",
+      "source_blob": "f083417d0113b8f28d83ccb54006136aabed6f36"
+    },
+    {
+      "bytes": 5140,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/LinearAlgebra/Separation.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "b33901d4f7548572cd6f0ccd24bb06db15b68cbafec6941078dcfb77622abff6",
+      "source_blob": "63bbd51db94053f5613210b27882ecad74058124"
+    },
+    {
+      "bytes": 1371,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/PaperFacing/AdaptedBasis.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "d19b00716be1951e2df300e1091c5c58c92059e7188152632fd475c5d9f7878e",
+      "source_blob": "94e60e36aeceb81320881ae8103f2e2c1bb54859"
+    },
+    {
+      "bytes": 2696,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/PaperFacing/Degree.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "8c2745cadeabc3d5aa74a08e310caf809816b1f841b80b088393cdfe8fd19f67",
+      "source_blob": "53c2827b5850c9204597c6ebdf59d78e07553caf"
+    },
+    {
+      "bytes": 4922,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/PaperFacing/Division.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "fed7e02f19fa75543c6265cb3a04e2ccab6a7684076aef59840bf2c7df6e08a3",
+      "source_blob": "152a6a2594a215ba54cf138c16ead176ee7bd523"
+    },
+    {
+      "bytes": 4317,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/PaperFacing/ExactLattice.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "1b355f96ad9a755b92485416b9d4558ecd96e558beeb1efa7ff50a36cb1c8daf",
+      "source_blob": "38595d0e4e83934219edbc5fb99fff2d27e723f7"
+    },
+    {
+      "bytes": 4086,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/PaperFacing/Joint.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "c2ce4c209f445ba2e7bc7815fd2ec32c39694ac430342b103f9add43b5482a9b",
+      "source_blob": "fc4923891aa340b607a3193c6c40efbe27db69de"
+    },
+    {
+      "bytes": 4154,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/PaperFacing/Lift.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "d9e9876fcf5e8caa44c5c530fc5574c720aba91f2fa6bf43bb771019072f1646",
+      "source_blob": "fc6e477c74975e9b5ef462e319161eca777105c8"
+    },
+    {
+      "bytes": 7209,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/PaperFacing/Overlattice.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "a03e8473b002798d92bb0f47d477e8523d5da071c37f7f89fb005b84311632ac",
+      "source_blob": "ade6b8fa8c993fe159ef35a9c8dcebd96f9cf721"
+    },
+    {
+      "bytes": 4109,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/PaperFacing/QuinticDegree.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "631dafaecd458bbfc6891bfd8f69573d785ee85bd3bbb0c86e7d0c18ab654cae",
+      "source_blob": "628b733d8d98b2e017c696c6fbfff8c88a61e6c4"
+    },
+    {
+      "bytes": 3201,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/PaperFacing/Realization.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "2bf7c20cde5c86b07fefff5efc0d75947380950e11250f6800a4ae485d798fef",
+      "source_blob": "98e6f75aba5ef2f990a53545be0dba646ae2150f"
+    },
+    {
+      "bytes": 5938,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/PaperFacing/Saturation.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "31e420ad8acf08ecb2f93a5edcf18c5d245aaf2f36efda8ed69621ad92d7c960",
+      "source_blob": "1a46189448fd705b1b4884d8ca3734530d9521e1"
+    },
+    {
+      "bytes": 3137,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/PaperFacing/Sharp.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "278e170fa23759d6b7eca16c3b272d5a1003a6e8dbfb25833fb62b6192738c8f",
+      "source_blob": "7850423ef84cc205179bacf64c6b3ac692946983"
+    },
+    {
+      "bytes": 3303,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/PaperFacing/TateLift.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "f799a91120381d22b91fd73614fe1bf7bbea6fedc9b0bc37092c938e456dcda3",
+      "source_blob": "cc8c11725607da9dbb8f102cf9f99d7a00f2a44c"
+    },
+    {
+      "bytes": 4151,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/PaperFacing/Translations.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "5257b8f3ab3e404ca46e459a05b580d3ab7c595897da34fc767aba5d659e6a4d",
+      "source_blob": "bc93f662fa7065316a717371db3d7aae97d3998b"
+    },
+    {
+      "bytes": 6893,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/PaperFacing/Transport.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "dd525cce36c54916edf510c9e46e95651c67a85a225ec075c3d136b9a1bf2425",
+      "source_blob": "fb72b099d322512fde42f177867636a2ed1cca10"
+    },
+    {
+      "bytes": 2564,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/PaperInterface.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "c1a67a0130c88fb28c02c4e6da2d7d5690da40255f3af841817413ff2c1a8449",
+      "source_blob": "43fe996bd61478384395c52a69488c39bc39dc25"
+    },
+    {
+      "bytes": 18441,
+      "mode": "100644",
+      "path": "lean/TavisRudd/Papers/Sym5FanoFamily/Verification/AxiomAudit.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "2ab29c5d2a71f1bd4d413bcb0bb34fc42a204b09dcf3517ecec2a45987bad9c1",
+      "source_blob": "2fc73de41e71434f57ec08a64c79a7b59f66f099"
+    },
+    {
+      "bytes": 567,
+      "mode": "100644",
+      "path": "lean/flake.lock",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "d09429301f88f348b7cbe8de2356bf024efa15063585c21c558afb515c3e77f5",
+      "source_blob": "a94690dcf77745bace173d0826ea8cbdf1cd9d34"
+    },
+    {
+      "bytes": 784,
+      "mode": "100644",
+      "path": "lean/flake.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "ad7a443cc6473e6ab6c7aad68e5da2a4cd597bd153e1a1949d9c38827058bf73",
+      "source_blob": "0f6fb85726eb8e49f2cd31ebfce84351b59b93f1"
+    },
+    {
+      "bytes": 3165,
+      "mode": "100644",
+      "path": "lean/lake-manifest.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "d9c5cc2c9b7df4d3967a3aa2f8c30f3c62c1c096777d6f2018381c493fe573f0",
+      "source_blob": "53690121b420c2ae0cde8100e7e802b8f2e64242"
+    },
+    {
+      "bytes": 324,
+      "mode": "100644",
+      "path": "lean/lakefile.toml",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "d5d33060228cb95e1e2880ef99074d7db108dcda9e8b56c4f6187eac7db956a0",
+      "source_blob": "1fbf7ed5b9c0aef6eee4a3ab95b123729301202a"
+    },
+    {
+      "bytes": 29,
+      "mode": "100644",
+      "path": "lean/lean-toolchain",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "72681913b978b3f7c2f48229836771f736f6e97d833917726b2263afbc6108ed",
+      "source_blob": "2694eb767c1d5dc7ed415291f32eb95968bd1340"
+    },
+    {
+      "bytes": 20666,
+      "mode": "100644",
+      "path": "lean/verification/README.md",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "f51008dc27ef81513f95a9140b647dea264ef545e67644473dfda469b5925748",
+      "source_blob": "2c07d22769e0e572a37512ea324e692fe9f483c0"
+    },
+    {
+      "bytes": 22509,
+      "mode": "100644",
+      "path": "lean/verification/check_formal_artifact.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "2e79a00283dca19c6ecdb3988e4762f6d09295deae80e65e68e0a5409ca50273",
+      "source_blob": "b7498a536e4834b853a3a87ca3c97d326705f201"
+    },
+    {
+      "bytes": 30582,
+      "mode": "100644",
+      "path": "lean/verification/claims.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "149b39b45326a742cdb09c5ff3418bfd42ac662e732c2b5478e54061f9b3a98e",
+      "source_blob": "e957590203a79e132bdcbfb976cb9f633c93310d"
+    },
+    {
+      "bytes": 383,
+      "mode": "100644",
+      "path": "lean/verification/dependency-graph.dot",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "f0de1ce315e251b41972cfb33c2daa4ab6b0876f62bccdac9d7e2ce0c4156504",
+      "source_blob": "54037339892dc4bec06b26a0d2b55330653a7e7d"
+    },
+    {
+      "bytes": 1153,
+      "mode": "100644",
+      "path": "lean/verification/dependency_graph.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "67976a1f97aacd87e0b431f424de0be00e20db05668833f81797f325fdf0f989",
+      "source_blob": "eb58f5904fd1304a6178bb754f9221b2635ef10a"
+    },
+    {
+      "bytes": 79079,
+      "mode": "100644",
+      "path": "lean/verification/elaborated_types.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "aabfee95d24359ce3257b50a8db5925b75bca2cd9bbb1215d870ea9464ac1fd5",
+      "source_blob": "6098e003344743ec4d5e3dcfccec9b52496ebc34"
+    },
+    {
+      "bytes": 12897,
+      "mode": "100644",
+      "path": "lean/verification/expected_axioms.txt",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "c068203a13b3728b62f264caf74e18ca7526070c48d1539b2cd65f40cb799e3d",
+      "source_blob": "802b5dc031096db8ef23c57c8f5b037d4486b1ba"
+    },
+    {
+      "bytes": 1072,
+      "mode": "100644",
+      "path": "lean/verification/refresh_claim_digests.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "f7c49c756f9a2bd05097075a81e8f16ea9988bcbe1b2e40e478e575ad4342e61",
+      "source_blob": "eb5c1ab59e48a7c0b59ee41a72203348b1653ad6"
+    },
+    {
+      "bytes": 2935,
+      "mode": "100644",
+      "path": "lean/verification/review_claim.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "33a1a3a22175eda266e51a1a147b06451b1d2b750410b2b49f47c1f6b7e216f2",
+      "source_blob": "4d62fa6b6a10b8b4d291f11366bdf2b737666d9e"
+    },
+    {
+      "bytes": 35921,
+      "mode": "100644",
+      "path": "lean/verification/test_formal_artifact.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "f0910959a852c3a87415dbc57553c069b4cd7d7a7c35b81704074f1be6b86550",
+      "source_blob": "d763d747770635f2a9da8ad06306fc75fac3223e"
+    },
+    {
+      "bytes": 6525,
       "mode": "100644",
       "path": "refs.bib",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "b859a94301acafa3891b1d8b7751dd3dadfb5ba9213838bd701c2c51b8482d5c",
-      "source_blob": "50cefb6687c8125114402d80f275dfd07b7d01de"
+      "sha256": "c63033331d2c44bf42b9929c750f53758031e7856c55145281a2240a548400df",
+      "source_blob": "ef3b0f8218a7ac0a4a9004760e7a4b9634ad5e52"
     },
     {
-      "bytes": 248836,
+      "bytes": 264056,
       "mode": "100644",
       "path": "sym5_fano_family.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "c8037f13402ec921a51c3bfe9588b973eb1074dcfb97939ce8ca67244b6e7d8e",
-      "source_blob": "1a937273582e425a38dd547f8059a941f0a1fdd7"
+      "sha256": "243b70a5571beee700fd7d1ee6c48aa78c558912af0b92f5aae291299420f216",
+      "source_blob": "bee66761af13eb205b61f01caa076d21cc050f70"
     },
     {
-      "bytes": 101224,
+      "bytes": 110485,
       "mode": "100644",
       "path": "sym5_fano_family.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "b450b64b3d13143e9d30d930ddebb2729a6dc7c733aa18b8297c44774bb575ee",
-      "source_blob": "0b5ed6b2a3b925f0a9b6b54b9d46c58766ab8080"
+      "sha256": "5ed84332d2f37ddbc1d276f14d27105dc3b592c3d6b272fd3b87ff4cf7a4bea4",
+      "source_blob": "d4f2ea66b9c16a87f7bae62fba780edc951a371b"
     },
     {
       "bytes": 4838,
