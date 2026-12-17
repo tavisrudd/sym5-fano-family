@@ -128,7 +128,10 @@ def reviewer_sources(manifest: dict[str, object]) -> tuple[Path, ...]:
             "PaperFacing.Overlattice", "Arithmetic.MinusPower", "Arithmetic.TateImage",
             "Arithmetic.FifthAction", "PaperFacing.TateLift", "LinearAlgebra.ProductDifference",
             "LinearAlgebra.FullChain", "LinearAlgebra.ChainAction", "Arithmetic.Quintic",
-            "Arithmetic.QuinticAction", "PaperFacing.QuinticDegree")]:
+            "Arithmetic.QuinticAction", "PaperFacing.QuinticDegree",
+            "LinearAlgebra.QuinticInertia", "LinearAlgebra.AffineInertia", "PaperFacing.FourInertia",
+            "Arithmetic.FrickeCount", "Arithmetic.FrickeRatio", "Arithmetic.FrickeSign",
+            "Arithmetic.FrickeBox", "PaperFacing.FrickeSample", "PaperFacing.CentralProportion")]:
         fail("wrong reviewer module list")
     result = tuple(ROOT / (module.replace(".", "/") + ".lean") for module in modules)
     for source in result:
@@ -290,9 +293,14 @@ PASSAGES = {
     "thm:cofinite": (r"\emph{The two classes.}", "Simplicity now gives all translations."),
     "thm:division-degree": (r"Write \(T=T_{u,\ell}\)", "contradicting the divisibility just proved."),
     "thm:cofinite/saturation": ("There are no residual invariants on the remaining fibres", "relation."),
+    "thm:cofinite/inertia": (r"On the \(d=\ell^6\) affine points",
+                              r"power is the identity even when \(\ell=7\)."),
+    "thm:central-proportion": (r"\emph{A positive proportion.}",
+                               r"Each carries a nonzero rational Selmer class at 29."),
 }
 INPUTS = {"thm:cofinite": ["lem:content"], "thm:division-degree": ["thm:cofinite"],
-          "thm:cofinite/saturation": []}
+          "thm:cofinite/saturation": [], "thm:cofinite/inertia": ["lem:four-inertia"],
+          "thm:central-proportion": ["thm:z-cofinite", "prop:root-number", "prop:zline-fricke"]}
 
 
 def passage_key(row: dict) -> str:
@@ -359,6 +367,9 @@ def check_rows(manifest: dict, signatures: dict[str, str]) -> None:
         names = row.get("declarations", [])
         prefixes = (("Translations.",) if key == "thm:cofinite" else
                     ("GlobalClasses.", "KernelTest.", "Saturation.") if key == "thm:cofinite/saturation" else
+                    ("QuinticInertia.", "AffineInertia.", "FourInertia.") if key == "thm:cofinite/inertia" else
+                    ("FrickeCount.", "FrickeRatio.", "FrickeSign.", "FrickeBox.",
+                     "FrickeSample.", "CentralProportion.") if key == "thm:central-proportion" else
                     ("Restriction.", "Separation.", "Joint.", "IntegralImage.", "Lift.",
                      "RelativeIndex.", "PowerQuotient.", "Denominators.", "Division.", "Degree.",
                      "IndexExample.", "Stabilizer.", "ContinuousDivision.", "Realization.", "Sharp.",
@@ -379,10 +390,17 @@ def check_rows(manifest: dict, signatures: dict[str, str]) -> None:
     unique_match(text, re.escape(r"\begin{lemma}\label{lem:content}"), "lem:content")
     if r"\ref{lem:content}" not in passage("thm:cofinite")[1]:
         fail("missing content dependency")
+    unique_match(text, re.escape(r"\begin{lemma}\label{lem:four-inertia}"), "lem:four-inertia")
+    if r"\ref{lem:four-inertia}" not in passage("thm:cofinite/inertia")[4]:
+        fail("missing inertia dependency")
+    _, central, _, _, preceding = passage("thm:central-proportion")
+    for label in INPUTS["thm:central-proportion"]:
+        if r"\ref{" + label + "}" not in preceding + central:
+            fail(f"missing central dependency {label}")
     if dependency_graph.emit(manifest) != GRAPH.read_text(encoding="utf-8"):
         fail("stale dependency graph")
     for path in (LEAN_README, VERIFICATION_README):
-        if "Of 3 selected proof passages, 3 are fragments." not in " ".join(path.read_text().split()):
+        if "Of 5 selected proof passages, 5 are fragments." not in " ".join(path.read_text().split()):
             fail(f"missing coverage snapshot in {path.relative_to(ROOT)}")
 
 
@@ -467,7 +485,7 @@ def main(argv: list[str] | None = None) -> None:
             fail(f"elaborated type mismatch for {changed[:5]}")
     check_rows(manifest, signatures)
     mode = "axiom-log" if args.axiom_log is not None else "source-only"
-    print(f"PASS mode={mode} terminals={len(terminals)} selected_passages=3 fragments=3")
+    print(f"PASS mode={mode} terminals={len(terminals)} selected_passages=5 fragments=5")
 
 
 if __name__ == "__main__":

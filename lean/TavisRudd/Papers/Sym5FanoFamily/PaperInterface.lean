@@ -39,3 +39,12 @@ import TavisRudd.Papers.Sym5FanoFamily.LinearAlgebra.ChainAction
 import TavisRudd.Papers.Sym5FanoFamily.Arithmetic.Quintic
 import TavisRudd.Papers.Sym5FanoFamily.Arithmetic.QuinticAction
 import TavisRudd.Papers.Sym5FanoFamily.PaperFacing.QuinticDegree
+import TavisRudd.Papers.Sym5FanoFamily.LinearAlgebra.QuinticInertia
+import TavisRudd.Papers.Sym5FanoFamily.LinearAlgebra.AffineInertia
+import TavisRudd.Papers.Sym5FanoFamily.PaperFacing.FourInertia
+import TavisRudd.Papers.Sym5FanoFamily.Arithmetic.FrickeCount
+import TavisRudd.Papers.Sym5FanoFamily.Arithmetic.FrickeRatio
+import TavisRudd.Papers.Sym5FanoFamily.Arithmetic.FrickeSign
+import TavisRudd.Papers.Sym5FanoFamily.Arithmetic.FrickeBox
+import TavisRudd.Papers.Sym5FanoFamily.PaperFacing.FrickeSample
+import TavisRudd.Papers.Sym5FanoFamily.PaperFacing.CentralProportion
